@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AMSHU Perfume — Maa Ka Aanchal | Premium fragrance for women and men.">
+<title>AMSHU Perfume | Maa Ka Aanchal</title>
+<style>
+:root {
+  --maroon:#4b100d;
+  --maroon2:#651712;
+  --gold:#b8872d;
+  --gold2:#e0bd6a;
+  --cream:#fbf5ec;
+  --ink:#1d1714;
+  --line:#dcc8ab;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.topbar{background:linear-gradient(90deg,#4b100d,#6d1914,#4b100d);color:#fff;text-align:center;padding:7px 12px;font-size:14px;letter-spacing:.4px}
+.nav{position:sticky;top:0;z-index:20;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:13px 4.5%;box-shadow:0 2px 12px #00000018}
+.logo{display:flex;align-items:center;gap:10px;color:#9a6a22}
+.logo-mark{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:28px;font-weight:700;position:relative}
+.logo-mark:after{content:"";position:absolute;inset:4px;border:1px solid var(--gold);border-radius:50%}
+.logo-text strong{display:block;font-family:Georgia,serif;font-size:28px;letter-spacing:6px}
+.logo-text small{font-size:10px;letter-spacing:2px;color:#7b4c21}
+.navlinks{display:flex;gap:30px;align-items:center;font-size:14px}
+.navlinks a{padding:8px 0;border-bottom:2px solid transparent}
+.navlinks a:hover,.navlinks a.active{color:#9a6a22;border-color:var(--gold)}
+.actions{display:flex;gap:9px;align-items:center}
+.wa{background:#5d1713;color:white;border-radius:25px;padding:10px 16px;font-weight:700}
+.cart{font-size:22px;position:relative;padding:6px}
+.badge{position:absolute;right:-2px;top:-1px;background:#4b100d;color:white;width:18px;height:18px;border-radius:50%;font-size:11px;display:grid;place-items:center}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:510px;background:linear-gradient(100deg,#fbf2e7,#ead6b8);overflow:hidden}
+.hero-copy{padding:70px 8%;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:14px;letter-spacing:.7px;margin-bottom:10px}
+h1{font-family:Georgia,serif;font-size:68px;letter-spacing:5px;color:#9a6a22;line-height:1.05}
+.subtitle{font-family:Georgia,serif;font-size:30px;color:#581c16;letter-spacing:2px;margin:10px 0}
+.tagline{font-size:22px;margin:12px 0 25px;white-space:pre-line}
+.features{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:25px}
+.feature{font-size:12px;text-align:center;min-width:75px}
+.feature b{display:block;font-size:25px;color:#9a6a22;margin-bottom:3px}
+.btn{display:inline-block;background:#5d1713;color:#fff;padding:14px 28px;border-radius:8px;font-weight:700;max-width:280px;text-align:center;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px #0002}
+.hero-visual{display:flex;align-items:center;justify-content:center;padding:18px}
+.hero-visual img{width:100%;max-width:560px;border-radius:8px;box-shadow:0 12px 35px #5a351d30}
+.men{background:linear-gradient(110deg,#080807,#191715);color:#fff}
+.men .hero-copy{order:2}
+.men .hero-visual{order:1}
+.men h1{color:#c99a40}
+.men .subtitle{color:#fff}
+.men .tagline{color:#eee}
+.men .btn{background:#e1b75b;color:#21170c}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);background:#f8f1e8;border-bottom:1px solid var(--line)}
+.benefit{padding:18px 15px;text-align:center;border-right:1px solid var(--line)}
+.benefit:last-child{border:0}
+.benefit b{font-size:14px;display:block}
+.benefit span{font-size:12px;color:#555}
+.notes{padding:30px 4%;background:#fff}
+.notes img{display:block;width:100%;max-width:1024px;margin:auto;border:1px solid #eadfce}
+.section-title{font-family:Georgia,serif;text-align:center;font-size:27px;margin-bottom:20px;color:#231915}
+.reviews{padding:45px 5%;background:#fffaf4}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:auto}
+.card{background:#fff;border:1px solid #e6d7c5;border-radius:12px;padding:20px;box-shadow:0 5px 16px #0000000b}
+.stars{color:#c99628;letter-spacing:2px}
+.person{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#d9c0a0,#f4e7d4);display:grid;place-items:center;font-weight:700;color:#6b3b1e}
+.footer{background:linear-gradient(100deg,#4b100d,#651712);color:#fff;padding:45px 6% 20px}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.2fr;gap:35px;max-width:1200px;margin:auto}
+.footer h3{color:#e3bc67;font-family:Georgia,serif;margin-bottom:13px}
+.footer p,.footer li{font-size:13px;color:#f5e9db}
+.footer ul{list-style:none;display:grid;gap:7px}
+.social{display:flex;gap:10px;margin-top:14px}
+.social a{width:34px;height:34px;border:1px solid #d8ad58;border-radius:50%;display:grid;place-items:center}
+.subscribe{display:flex;margin-top:10px}
+.subscribe input{min-width:0;flex:1;padding:12px;border:0;border-radius:6px 0 0 6px}
+.subscribe button{border:0;background:#dcb55f;padding:0 15px;border-radius:0 6px 6px 0;font-weight:700}
+.copy{text-align:center;margin-top:30px;padding-top:15px;border-top:1px solid #8b4c45;font-size:12px}
+@media(max-width:900px){
+ .navlinks{display:none}
+ .hero{grid-template-columns:1fr}
+ .hero-copy{padding:45px 7%}
+ .men .hero-copy,.men .hero-visual{order:initial}
+ h1{font-size:54px}
+ .benefits{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .logo-text strong{font-size:21px;letter-spacing:4px}
+ .logo-mark{width:40px;height:40px;font-size:23px}
+ .actions .wa{font-size:0;padding:10px 12px}
+ .actions .wa:before{content:"☏";font-size:18px}
+ h1{font-size:45px}
+ .subtitle{font-size:23px}
+ .review-grid{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .features{gap:12px}
+}
+</style>
+</head>
+<body>
+<div class="topbar">♡ खुशबू जो भरे दिल में माँ का आँचल ♡</div>
+
+<header class="nav">
+  <a href="#home" class="logo">
+    <span class="logo-mark">A</span>
+    <span class="logo-text"><strong>AMSHU</strong><small></small></span>
+  </a>
+  <nav class="navlinks">
+    <a class="active" href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#notes">Fragrance Notes</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <a class="wa" href="https://wa.me/917734979956" target="_blank" rel="noopener">WhatsApp&nbsp; 7734979956</a>
+    <button class="cart" aria-label="Cart" onclick="addToCart()">🛒<span class="badge" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero" id="products">
+  <div class="hero-copy">
+    <div class="eyebrow">PREMIUM PERFUME FOR WOMEN</div>
+    <h1>AMSHU</h1>
+    <div class="subtitle">MAA KA AANCHAL</div>
+    <div class="tagline">खुशबू जो भर दे
+माँ का आँचल</div>
+    <div class="features">
+      <div class="feature"><b>◷</b>LONG<br>LASTING</div>
+      <div class="feature"><b>✥</b>PREMIUM<br>QUALITY</div>
+      <div class="feature"><b>♧</b>UNIQUE<br>FRAGRANCE</div>
+      <div class="feature"><b>❧</b>MADE FOR<br>INDIAN SOUL</div>
+    </div>
+    <a class="btn" href="https://wa.me/917734979956?text=Namaste%20AMSHU%20Perfume%20order%20karna%20hai" target="_blank" rel="noopener">◉ ORDER NOW ON WHATSAPP<br><span>7734979956</span></a>
+  </div>
+  <div class="hero-visual">
+<img src="1.png"/>
+    </div>
+</section>
+
+<section class="hero men" id="about">
+  <div class="hero-copy">
+    <div class="eyebrow">PREMIUM PERFUME FOR MEN</div>
+<img src="2"/>
+</div>
+    <h1>AMSHU</h1>
+    <div class="subtitle">MAA KA AANCHAL</div>
+    <div class="tagline">खुशबू जो हर लम्हा
+याद दिलाए माँ का आँचल</div>
+    <div class="features">
+      <div class="feature"><b>◷</b>LONG<br>LASTING</div>
+      <div class="feature"><b>✥</b>PREMIUM<br>QUALITY</div>
+      <div class="feature"><b>♧</b>UNIQUE<br>FRAGRANCE</div>
+      <div class="feature"><b>❧</b>MADE FOR<br>INDIAN SOUL</div>
+    </div>
+    <a class="btn" href="https://wa.me/917734979956?text=Namaste%20AMSHU%20Perfume%20order%20karna%20hai" target="_blank" rel="noopener">◉ ORDER NOW ON WHATSAPP<br><span>7734979956</span></a>
+  </div>
+  <div class="hero-visual">
+    <img src="2.jpg"/>
+    </div>
+    </section>
+  
+</section>
+
+<section class="benefits">
+  <div class="benefit"><b>🚚 FREE DELIVERY</b><span>On Prepaid Orders</span></div>
+  <div class="benefit"><b>🛡️ SECURE PAYMENT</b><span>100% Safe &amp; Secure</span></div>
+  <div class="benefit"><b>↩ EASY RETURNS</b><span>7 Days Return Policy</span></div>
+  <div class="benefit"><b>🎧 CUSTOMER SUPPORT</b><span>We're Here to Help</span></div>
+</section>
+
+<section class="notes" id="notes">
+  <img src="1.png"/>
+</section>
+
+<section class="reviews" id="reviews">
+  <h2 class="section-title">WHAT OUR CUSTOMERS SAY</h2>
+  <div class="review-grid">
+    <article class="card">
+      <div class="person"><div class="avatar">PS</div><div><b>Priya Sharma</b><div class="stars">★★★★★</div></div></div>
+      <p>Maa Ka Aanchal की खुशबू बहुत ही प्यारी है, बहुत ही long lasting है।</p>
+    </article>
+    <article class="card">
+      <div class="person"><div class="avatar">RV</div><div><b>Rahul Verma</b><div class="stars">★★★★★</div></div></div>
+      <p>बेहतरीन fragrance और packaging. Definitely worth it!</p>
+    </article>
+    <article class="card">
+      <div class="person"><div class="avatar">NJ</div><div><b>Neha Jain</b><div class="stars">★★★★★</div></div></div>
+      <p>यह खुशबू दिल को सुकून देती है। मेरी favorite perfume बन गई है।</p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-grid">
+    <div>
+      <h3>AMSHU</h3>
+      <p></p>
+      <p style="margin-top:10px">खुशबू जो भरे दिल में माँ का आँचल</p>
+      <div class="social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="https://wa.me/917734979956" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+      </div>
+    </div>
+    <div>
+      <h3>QUICK LINKS</h3>
+      <ul>
+        <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li>
+        <li><a href="#products">Products</a></li><li><a href="#notes">Fragrance Notes</a>
+        </li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>CONTACT US</h3>
+      <p>☎ 7734979956</p>
+      <p>✉ amshuperfume@gmail.com</p>
+      <p>⌖ Alwar, Rajasthan, India</p>
+    </div>
+    <div>
+      <h3>STAY UPDATED</h3>
+      <p>Subscribe to get special offers and latest updates.</p>
+      <form class="subscribe" onsubmit="subscribeUser(event)">
+        <input id="email" type="email" placeholder="Enter your email" required>
+        <button>SUBSCRIBE</button>
+      </form>
+    </div>
+  </div>
+  <div class="copy">© 2026 AMSHU Perfume. All Rights Reserved.</div>
+</footer>
+
+<script>
+let cart = 0;
+function addToCart(){
+  cart++;
+  document.getElementById('cartCount').textContent = cart;
+  alert('AMSHU perfume cart में add हो गया!');
+}
+function subscribeUser(e){
+  e.preventDefault();
+  const email = document.getElementById('email').value;
+  alert('Thank you! ' + email + ' को AMSHU updates मिलेंगे।');
+  e.target.reset();
+}
+</script>
+</body>
+</html>
